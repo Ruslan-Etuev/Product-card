@@ -17,11 +17,9 @@ const carInfo={
   year: 2009,
   transmission: "automat",
   color: "white",
-  carOwner: {
-  owner:user
   }
-}
-console.log(carInfo);
+  carInfo.owner="Ruslan";
+  console.log(carInfo);
 
 
 function checkProperty(has) {
